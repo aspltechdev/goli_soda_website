@@ -10,8 +10,9 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "framer-motion": "^14.6.0",
-    "lucide-react": "^1.61.0",
+    "framer-motion": "^14.14.0",
+    "gsap": "^3.15.1",
+    "lucide-react": "^1.84.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
