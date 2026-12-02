@@ -1345,3 +1345,533 @@
     animation: none;
   }
 }
+
+
+/* =====================================================
+   GOLI SODA — MOBILE HERO REPAIR
+   Desktop CSS is NOT changed.
+   Based on the supplied mobile screenshot.
+===================================================== */
+
+/* TABLET — 900px to 761px */
+
+@media (max-width: 900px) and (min-width: 761px) {
+
+  .goli-hero-hero-container {
+    width: 92%;
+    grid-template-columns: 1fr 0.9fr;
+    gap: 16px;
+  }
+
+  .goli-hero-hero-copy h1 {
+    font-size: clamp(38px, 4.5vw, 48px);
+    line-height: 1.08;
+    letter-spacing: -1.5px;
+  }
+
+  .goli-hero-hero-visual {
+    min-height: 390px;
+  }
+
+  .goli-hero-hero-product-image {
+    height: 390px;
+  }
+
+  .goli-hero-hero-floating-card {
+    max-width: 165px;
+    padding: 10px;
+  }
+
+  .goli-hero-hero-card-manufacturing {
+    left: 0;
+  }
+
+  .goli-hero-hero-card-growth {
+    right: 0;
+  }
+}
+
+
+/* =====================================================
+   TABLET PORTRAIT — 760px
+===================================================== */
+
+@media (max-width: 760px) {
+
+  .goli-hero-hero {
+    min-height: 0;
+    height: auto;
+    padding: 42px 0 55px;
+  }
+
+  .goli-hero-hero-container {
+    width: 90%;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .goli-hero-hero-copy {
+    width: 100%;
+  }
+
+  .goli-hero-hero-eyebrow {
+    margin-bottom: 20px;
+    padding: 9px 13px;
+    font-size: 9px;
+  }
+
+  .goli-hero-hero-copy h1 {
+    max-width: 580px;
+    font-size: clamp(38px, 7vw, 52px);
+    line-height: 1.08;
+    letter-spacing: -1.7px;
+    margin-bottom: 20px;
+  }
+
+  .goli-hero-hero-description {
+    max-width: 540px;
+    font-size: 14px;
+    line-height: 1.75;
+    margin-bottom: 23px;
+  }
+
+  .goli-hero-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .goli-hero-hero-btn {
+    min-height: 49px;
+    padding: 12px 18px;
+    font-size: 11px;
+  }
+
+  .goli-hero-hero-benefits {
+    margin-top: 24px;
+    padding-top: 20px;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .goli-hero-hero-benefit {
+    flex: 1;
+    padding: 0 8px;
+    font-size: 10px;
+  }
+
+  .goli-hero-hero-visual {
+    width: 100%;
+    min-height: 390px;
+    margin: 0 auto;
+  }
+
+  .goli-hero-hero-product-image {
+    width: 100%;
+    height: 390px;
+  }
+
+  .goli-hero-hero-floating-card {
+    max-width: 175px;
+    padding: 10px;
+  }
+
+  .goli-hero-hero-image-caption {
+    right: 3%;
+    bottom: 0;
+  }
+
+}
+
+
+/* =====================================================
+   MOBILE — 600px
+===================================================== */
+
+@media (max-width: 600px) {
+
+  /* Main hero section */
+
+  .goli-hero-hero {
+    min-height: 0;
+    height: auto;
+    padding: 30px 0 38px;
+    overflow: hidden;
+  }
+
+  .goli-hero-hero-container {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  /* Text */
+
+  .goli-hero-hero-copy {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .goli-hero-hero-eyebrow {
+    display: inline-flex;
+    max-width: 100%;
+    margin-bottom: 17px;
+    padding: 8px 11px;
+    font-size: 8px;
+    letter-spacing: 0.8px;
+  }
+
+  .goli-hero-hero-copy h1 {
+    max-width: 100%;
+    margin-bottom: 18px;
+    font-size: clamp(34px, 8.2vw, 46px);
+    line-height: 1.08;
+    letter-spacing: -1.5px;
+    overflow-wrap: normal;
+  }
+
+  .goli-hero-hero-description {
+    max-width: 100%;
+    margin-bottom: 20px;
+    font-size: 12px;
+    line-height: 1.75;
+  }
+
+  /* Buttons */
+
+  .goli-hero-hero-actions {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .goli-hero-hero-btn {
+    width: 100%;
+    min-height: 46px;
+    padding: 12px 16px;
+    font-size: 11px;
+  }
+
+  /* Benefits */
+
+  .goli-hero-hero-benefits {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 22px;
+    padding-top: 18px;
+  }
+
+  .goli-hero-hero-benefit {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7px;
+    padding: 0 5px;
+    border-right: 1px solid rgba(35, 31, 32, 0.1);
+    font-size: 9px;
+    line-height: 1.4;
+  }
+
+  .goli-hero-hero-benefit:first-child {
+    padding-left: 0;
+  }
+
+  .goli-hero-hero-benefit:last-child {
+    padding-right: 0;
+    border-right: 0;
+  }
+
+  .goli-hero-hero-benefit-icon {
+    width: 33px;
+    height: 33px;
+  }
+
+  /* Bottom note */
+
+  .goli-hero-hero-bottom-note {
+    margin-top: 18px;
+    gap: 10px;
+  }
+
+  .goli-hero-hero-mini-bottles {
+    width: 36px;
+    height: 36px;
+  }
+
+  /* Product visual */
+
+  .goli-hero-hero-visual {
+    width: 100%;
+    min-height: 0;
+    height: auto;
+    aspect-ratio: 1 / 0.88;
+    margin: 4px auto 0;
+    overflow: visible;
+  }
+
+  .goli-hero-hero-red-orbit {
+    width: 76%;
+  }
+
+  .goli-hero-hero-red-orbit::before {
+    inset: -13px;
+  }
+
+  .goli-hero-hero-image-halo {
+    width: 80%;
+  }
+
+  .goli-hero-hero-product-image {
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+  }
+
+  .goli-hero-hero-product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+  }
+
+  /* Floating cards */
+
+  .goli-hero-hero-floating-card {
+    max-width: 145px;
+    padding: 8px;
+    gap: 7px;
+  }
+
+  .goli-hero-hero-card-icon {
+    width: 29px;
+    height: 29px;
+  }
+
+  .goli-hero-hero-floating-card strong {
+    font-size: 8px;
+  }
+
+  .goli-hero-hero-floating-card small {
+    font-size: 6px;
+  }
+
+  .goli-hero-hero-card-manufacturing {
+    top: 8%;
+    left: 0;
+  }
+
+  .goli-hero-hero-card-growth {
+    right: 0;
+    bottom: 12%;
+  }
+
+  .goli-hero-hero-image-caption {
+    right: 2%;
+    bottom: -8px;
+    max-width: 170px;
+    font-size: 8px;
+  }
+
+  .goli-hero-hero-scroll {
+    display: none;
+  }
+
+}
+
+
+/* =====================================================
+   SMALL PHONES — 420px
+===================================================== */
+
+@media (max-width: 420px) {
+
+  .goli-hero-hero {
+    padding: 25px 0 30px;
+  }
+
+  .goli-hero-hero-container {
+    width: 89%;
+    gap: 10px;
+  }
+
+  .goli-hero-hero-copy h1 {
+    font-size: clamp(32px, 8.8vw, 38px);
+    line-height: 1.1;
+    letter-spacing: -1.1px;
+  }
+
+  .goli-hero-hero-description {
+    font-size: 11px;
+    line-height: 1.75;
+  }
+
+  .goli-hero-hero-eyebrow {
+    font-size: 7px;
+    letter-spacing: 0.5px;
+  }
+
+  .goli-hero-hero-btn {
+    min-height: 45px;
+    font-size: 10px;
+  }
+
+  .goli-hero-hero-benefits {
+    gap: 5px;
+    margin-top: 19px;
+    padding-top: 16px;
+  }
+
+  .goli-hero-hero-benefit {
+    font-size: 8px;
+    padding: 0 4px;
+  }
+
+  .goli-hero-hero-benefit-icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .goli-hero-hero-visual {
+    aspect-ratio: 1 / 0.94;
+  }
+
+  .goli-hero-hero-floating-card {
+    max-width: 128px;
+    padding: 7px;
+  }
+
+  .goli-hero-hero-card-manufacturing {
+    top: 6%;
+    left: 0;
+  }
+
+  .goli-hero-hero-card-growth {
+    right: 0;
+    bottom: 11%;
+  }
+
+  .goli-hero-hero-image-caption {
+    max-width: 145px;
+    font-size: 7px;
+  }
+
+}
+
+
+/* =====================================================
+   EXTRA SMALL PHONES — 360px
+===================================================== */
+
+@media (max-width: 360px) {
+
+  .goli-hero-hero-container {
+    width: 90%;
+  }
+
+  .goli-hero-hero-copy h1 {
+    font-size: 31px;
+    letter-spacing: -0.9px;
+  }
+
+  .goli-hero-hero-eyebrow {
+    font-size: 6.5px;
+    padding: 7px 9px;
+  }
+
+  .goli-hero-hero-description {
+    font-size: 10.5px;
+  }
+
+  .goli-hero-hero-benefit {
+    font-size: 7px;
+  }
+
+  .goli-hero-hero-visual {
+    aspect-ratio: 1 / 1;
+  }
+
+  .goli-hero-hero-floating-card {
+    max-width: 115px;
+  }
+
+  .goli-hero-hero-image-caption {
+    max-width: 125px;
+    font-size: 6.5px;
+  }
+
+}
+
+
+/* =====================================================
+   CINEMATIC STORY — MOBILE HEIGHT FIX
+===================================================== */
+
+@media (max-width: 600px) {
+
+  .goli-hero-hero-story-section {
+    min-height: 0;
+    height: auto;
+    overflow: hidden;
+  }
+
+  .goli-hero-hero-story-section .goli-hero-hero {
+    height: auto;
+    min-height: 0;
+    padding: 30px 0 55px;
+    overflow: hidden;
+  }
+
+  .goli-hero-hero-story-section .goli-hero-hero-container {
+    min-height: 0;
+    padding-top: 0;
+  }
+
+  .goli-hero-hero-story-section .goli-hero-hero-visual {
+    min-height: 0;
+  }
+
+  .goli-hero-hero-story-section .goli-hero-hero-floating-card {
+    display: none;
+  }
+
+  .goli-hero-hero-story-section .goli-hero-hero-scroll {
+    display: none;
+  }
+
+  .goli-hero-hero-scroll-story {
+    width: 90%;
+  }
+
+  .goli-hero-hero-scroll-story h2 {
+    font-size: clamp(34px, 9vw, 42px);
+    line-height: 1.05;
+    letter-spacing: -1.3px;
+  }
+
+  .goli-hero-hero-scroll-story p {
+    font-size: 12px;
+    line-height: 1.7;
+  }
+
+}
+
+
+/* =====================================================
+   REDUCED MOTION
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .goli-hero-hero-bubble,
+  .goli-hero-hero-scroll-line::after,
+  .goli-hero-hero-scroll-mouse span {
+    animation: none !important;
+  }
+
+}
