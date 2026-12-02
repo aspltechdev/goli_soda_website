@@ -1,1202 +1,602 @@
-
-/* =========================================================
-   GOLI SODA — CINEMATIC SERVICES EXPERIENCE
-   Visual direction: Heritage x Modern Business
-   GSAP ScrollTrigger compatible
-========================================================= */
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
 
 .services-section {
-  --s-red: #ed1c24;
-  --s-red-dark: #b71019;
-  --s-cream: #fff3df;
-  --s-cream-light: #fff9ef;
-  --s-brown: #351b12;
-  --s-dark: #100b08;
-  --s-muted: #8f7969;
+  --services-red: #ed1c24;
+  --services-red-deep: #b90e18;
+  --services-ink: #2b211e;
+  --services-muted: #76645d;
+  --services-cream: #fff5eb;
 
   position: relative;
+  isolation: isolate;
+  z-index: 1;
   width: 100%;
   min-height: 100vh;
   overflow: clip;
-  color: #fff;
-  background: var(--s-dark);
+  color: var(--services-ink);
+  background: var(--services-cream);
+  font-family: "DM Sans", sans-serif;
 }
 
 .services-scene {
   position: relative;
-  width: 100%;
-  height: 100svh;
-  min-height: 760px;
-  overflow: hidden;
   isolation: isolate;
-  background: var(--s-dark);
+  width: 100%;
+  height: 100vh;
+  min-height: 720px;
+  overflow: hidden;
+  background: #fff4e9;
 }
-
-/* =========================================================
-   BACKGROUND
-========================================================= */
 
 .services-background {
   position: absolute;
-  z-index: -5;
-  inset: -7%;
-
+  inset: 0;
+  z-index: -4;
   background-image: var(--services-bg-image);
-  background-position: center;
   background-size: cover;
-  background-repeat: no-repeat;
-
-  filter: brightness(0.34) saturate(0.75);
-  transform: scale(1.06);
+  background-position: center;
 }
 
 .services-background-overlay {
   position: absolute;
-  z-index: -4;
   inset: 0;
-
+  z-index: -3;
   background:
-    linear-gradient(
-      105deg,
-      rgba(13, 8, 6, 0.97) 0%,
-      rgba(13, 8, 6, 0.88) 43%,
-      rgba(13, 8, 6, 0.56) 75%,
-      rgba(13, 8, 6, 0.7) 100%
-    ),
-    linear-gradient(
-      0deg,
-      rgba(10, 7, 5, 0.95) 0%,
-      transparent 50%
-    );
+    radial-gradient(ellipse at 25% 22%, rgba(255,255,255,.84), transparent 48%),
+    linear-gradient(112deg, rgba(255,249,241,.94), rgba(255,239,222,.82) 54%, rgba(255,220,202,.5));
 }
 
 .services-background-glow {
   position: absolute;
-  z-index: -3;
-  top: -35%;
-  right: -10%;
-
-  width: 75vw;
-  height: 75vw;
-  max-width: 1000px;
-  max-height: 1000px;
-
+  z-index: -2;
+  width: 620px;
+  height: 620px;
+  top: -260px;
+  right: -100px;
   border-radius: 50%;
-  background: radial-gradient(
-    circle,
-    rgba(237, 28, 36, 0.18),
-    rgba(237, 28, 36, 0.04) 40%,
-    transparent 70%
-  );
-
-  filter: blur(45px);
+  background: radial-gradient(circle, rgba(237,28,36,.12), transparent 68%);
+  filter: blur(12px);
   pointer-events: none;
 }
 
 .services-grain {
   position: absolute;
-  z-index: 15;
   inset: 0;
-  opacity: 0.11;
+  z-index: -1;
+  opacity: .1;
   pointer-events: none;
-
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.2'/%3E%3C/svg%3E");
 }
-
-/* =========================================================
-   DECORATIVE WATERMARK
-========================================================= */
 
 .services-watermark {
   position: absolute;
   z-index: -1;
-  top: 2%;
-  right: -2%;
-
-  color: rgba(255, 255, 255, 0.025);
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(150px, 22vw, 330px);
-  font-weight: 900;
-  line-height: 0.72;
-  letter-spacing: -15px;
+  right: 4vw;
+  top: 3vh;
+  color: rgba(185,14,24,.045);
+  font: 800 clamp(100px, 17vw, 250px)/.78 "Manrope", sans-serif;
+  letter-spacing: -.1em;
   text-align: right;
-
   pointer-events: none;
-  user-select: none;
 }
 
-/* =========================================================
-   HERO INTRO AREA
-========================================================= */
-
-.services-hero {
+.services-opening {
   position: absolute;
-  z-index: 2;
-  top: 7%;
-  left: 8%;
-  right: 8%;
-
+  inset: 0;
   display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
+  grid-template-columns: minmax(0, 1.05fr) minmax(360px, .95fr);
   align-items: center;
-  gap: 4%;
-
-  min-height: 33%;
+  gap: 3vw;
+  padding: 6vh clamp(48px, 8vw, 130px) 9vh;
 }
 
-.services-heading {
-  position: relative;
-  z-index: 3;
-  max-width: 650px;
+.services-intro {
+  max-width: 690px;
   will-change: transform, opacity;
 }
-
-/* Eyebrow */
 
 .services-eyebrow {
   display: inline-flex;
   align-items: center;
-  gap: 11px;
-
-  color: rgba(255, 255, 255, 0.76);
+  gap: 10px;
+  color: var(--services-red-deep);
   font-size: 10px;
   font-weight: 800;
-  letter-spacing: 2.5px;
+  letter-spacing: .19em;
 }
 
 .services-eyebrow-dot {
-  position: relative;
-  width: 8px;
-  height: 8px;
-  flex-shrink: 0;
-
-  border-radius: 50%;
-  background: var(--s-red);
-  box-shadow: 0 0 16px rgba(237, 28, 36, 0.8);
+  width: 25px;
+  height: 2px;
+  border-radius: 4px;
+  background: var(--services-red);
 }
 
-.services-eyebrow-dot::after {
-  content: "";
-  position: absolute;
-  inset: -5px;
-
-  border: 1px solid rgba(237, 28, 36, 0.5);
-  border-radius: 50%;
-
-  animation: servicesPulse 2s infinite;
+.services-intro h2 {
+  margin: 22px 0 0;
+  color: var(--services-ink);
+  font: 800 clamp(44px, 5vw, 76px)/1 "Manrope", sans-serif;
+  letter-spacing: -.075em;
 }
 
-@keyframes servicesPulse {
-  0% {
-    transform: scale(0.7);
-    opacity: 1;
-  }
-
-  100% {
-    transform: scale(1.8);
-    opacity: 0;
-  }
-}
-
-/* Main heading */
-
-.services-heading h2 {
-  margin: 22px 0 17px;
-
-  color: #fff;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(43px, 5.1vw, 76px);
-  line-height: 0.96;
-  font-weight: 700;
-  letter-spacing: -3.2px;
-}
-
-.services-heading h2 span {
-  color: var(--s-red);
-}
-
-/* Heading underline */
+.services-intro h2 span { color: var(--services-red); }
 
 .services-title-underline {
-  width: 80px;
-  height: 3px;
-  margin: 21px 0;
-
-  background: var(--s-red);
-  box-shadow: 0 0 15px rgba(237, 28, 36, 0.45);
+  width: 88px;
+  height: 4px;
+  margin: 24px 0;
+  border-radius: 10px;
+  background: linear-gradient(90deg, var(--services-red), rgba(237,28,36,.08));
 }
 
-/* Description */
-
-.services-heading > p {
-  max-width: 550px;
+.services-intro > p {
+  max-width: 520px;
   margin: 0;
-
-  color: rgba(255, 255, 255, 0.66);
-  font-size: 13px;
+  color: #68564f;
+  font-size: 15px;
   line-height: 1.85;
 }
 
-/* =========================================================
-   HERO STATS
-========================================================= */
-
 .services-hero-stats {
   display: flex;
-  align-items: center;
-  gap: 35px;
-  margin-top: 25px;
+  flex-wrap: wrap;
+  gap: clamp(24px, 3vw, 45px);
+  margin-top: 34px;
 }
 
-.services-hero-stats > div {
+.services-hero-stats div {
   display: flex;
   flex-direction: column;
   gap: 5px;
 }
 
 .services-hero-stats strong {
-  color: #fff;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 24px;
-  line-height: 1;
+  color: var(--services-red-deep);
+  font: 800 25px "Manrope", sans-serif;
+  letter-spacing: -.05em;
 }
 
 .services-hero-stats span {
-  color: rgba(255, 255, 255, 0.48);
-  font-size: 8px;
-  font-weight: 700;
-  letter-spacing: 1.3px;
+  color: #806d65;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .11em;
 }
-
-/* =========================================================
-   PRODUCT VISUAL
-========================================================= */
 
 .services-product-visual {
   position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
   width: 100%;
-  height: 340px;
-
-  transform-origin: center center;
-  will-change: transform;
-}
-
-.services-product-glow {
-  position: absolute;
-  width: 300px;
-  height: 300px;
-
-  border-radius: 50%;
-  background: radial-gradient(
-    circle,
-    rgba(237, 28, 36, 0.25),
-    rgba(237, 28, 36, 0.06) 50%,
-    transparent 72%
-  );
-
-  filter: blur(20px);
+  height: min(68vh, 590px);
+  display: grid;
+  place-items: center;
+  will-change: transform, opacity;
 }
 
 .services-product-visual img {
   position: relative;
   z-index: 2;
-
   display: block;
-  width: min(100%, 480px);
+  width: 100%;
   height: 100%;
-
   object-fit: contain;
-  object-position: center;
+  filter: drop-shadow(0 28px 35px rgba(89,44,28,.18));
+}
 
-  filter:
-    drop-shadow(0 25px 30px rgba(0, 0, 0, 0.5))
-    drop-shadow(0 0 35px rgba(237, 28, 36, 0.1));
+.services-product-glow {
+  position: absolute;
+  width: 82%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(237,28,36,.13), rgba(255,255,255,.16) 45%, transparent 72%);
+  filter: blur(12px);
 }
 
 .services-product-caption {
   position: absolute;
   z-index: 3;
   right: 0;
-  bottom: 3%;
-
-  color: rgba(255, 255, 255, 0.52);
-  font-size: 8px;
+  bottom: 2%;
+  color: rgba(90,56,43,.7);
+  font-size: 9px;
   font-weight: 800;
-  letter-spacing: 2px;
-  line-height: 1.8;
+  letter-spacing: .16em;
+  line-height: 1.7;
   text-align: right;
 }
 
-/* =========================================================
-   CREAM OPPORTUNITY PANEL
-========================================================= */
-
+/* Business cards chapter */
 .services-opportunity-panel {
   position: absolute;
-  z-index: 5;
+  z-index: 4;
   left: 0;
   right: 0;
-  bottom: 10%;
-
-  width: 100%;
-  min-height: 39%;
-
-  padding: 25px 0 25px;
-
-  color: var(--s-brown);
-  background:
-    radial-gradient(
-      ellipse at 15% 0%,
-      rgba(255, 255, 255, 0.9),
-      transparent 45%
-    ),
-    linear-gradient(
-      135deg,
-      #fff8eb 0%,
-      #f8e8d2 100%
-    );
-
-  border-radius: 55px 55px 0 0;
-  box-shadow:
-    0 -22px 75px rgba(0, 0, 0, 0.28),
-    inset 0 1px rgba(255, 255, 255, 0.8);
-
-  will-change: transform;
+  bottom: 8.5%;
+  padding: 0 clamp(38px, 7vw, 112px);
+  will-change: transform, opacity;
 }
-
-/* Panel heading */
 
 .services-panel-heading {
   display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 15px;
-
-  margin: 0 8% 20px;
+  align-items: end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 22px;
 }
 
-.services-panel-heading > span {
-  width: 35px;
-  height: 1px;
-  background: rgba(166, 31, 27, 0.4);
-}
-
-.services-panel-heading strong {
-  color: #a7191e;
+.services-panel-heading > div > span {
+  color: var(--services-red-deep);
   font-size: 9px;
-  font-weight: 900;
-  letter-spacing: 2.5px;
+  font-weight: 800;
+  letter-spacing: .2em;
 }
 
-/* =========================================================
-   HORIZONTAL CARD WINDOW
-========================================================= */
+.services-panel-heading h3 {
+  margin: 7px 0 0;
+  color: var(--services-ink);
+  font: 800 clamp(24px, 2.5vw, 36px)/1.1 "Manrope", sans-serif;
+  letter-spacing: -.055em;
+}
+
+.services-panel-count {
+  padding-bottom: 4px;
+  color: rgba(93,64,52,.6);
+  font: 800 10px "Manrope", sans-serif;
+  letter-spacing: .13em;
+}
 
 .services-cards-window {
   width: 100%;
   overflow: hidden;
+  padding: 4px 2px 18px;
 }
 
 .services-cards-track {
   display: flex;
   align-items: stretch;
-  gap: 18px;
-
+  gap: 17px;
   width: max-content;
-  padding: 0 8%;
-
   will-change: transform;
 }
 
-/* =========================================================
-   SERVICE CARD
-========================================================= */
-
 .service-card {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-
-  flex: 0 0 265px;
-  width: 265px;
-  min-height: 270px;
+  flex: 0 0 clamp(275px, 25vw, 350px);
+  min-height: 405px;
   overflow: hidden;
-
-  color: var(--s-brown);
-  background: var(--s-cream-light);
-
-  border: 1px solid rgba(93, 46, 26, 0.1);
-  border-radius: 13px;
-
-  box-shadow:
-    0 9px 25px rgba(69, 35, 19, 0.08),
-    inset 0 1px rgba(255, 255, 255, 0.8);
-
-  will-change: transform, opacity;
-
-  transition:
-    box-shadow 0.35s ease,
-    border-color 0.35s ease;
+  border: 1px solid rgba(126,76,54,.14);
+  border-radius: 21px;
+  background: rgba(255,252,247,.94);
+  box-shadow: 0 15px 38px rgba(79,43,28,.09);
+  transform-origin: center center;
+  transition: border-color .25s ease, box-shadow .25s ease;
 }
 
 .service-card:hover {
-  border-color: rgba(237, 28, 36, 0.45);
-
-  box-shadow:
-    0 18px 38px rgba(69, 35, 19, 0.16),
-    0 0 0 1px rgba(237, 28, 36, 0.08);
+  border-color: rgba(237,28,36,.28);
+  box-shadow: 0 22px 48px rgba(79,43,28,.14);
 }
-
-/* Card image */
 
 .service-card-image {
   position: relative;
-  flex: 0 0 115px;
-  height: 115px;
+  height: 166px;
   overflow: hidden;
-  background: #32170f;
+  background: #f1d9c9;
 }
 
 .service-card-image img {
   display: block;
   width: 100%;
   height: 100%;
-
   object-fit: cover;
-
-  transition:
-    transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+  transition: transform .6s cubic-bezier(.2,.7,.2,1);
 }
 
-.service-card:hover .service-card-image img {
-  transform: scale(1.08);
-}
+.service-card:hover .service-card-image img { transform: scale(1.06); }
 
 .service-image-overlay {
   position: absolute;
   inset: 0;
-
-  background:
-    linear-gradient(
-      0deg,
-      rgba(18, 8, 5, 0.65),
-      transparent 75%
-    ),
-    linear-gradient(
-      120deg,
-      rgba(18, 8, 5, 0.16),
-      transparent
-    );
+  background: linear-gradient(180deg, rgba(39,17,10,.03), rgba(39,17,10,.38));
 }
-
-/* Card number */
 
 .service-number {
   position: absolute;
-  top: 12px;
+  top: 14px;
   left: 15px;
-
-  color: #fff;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 27px;
-  font-weight: 700;
+  color: white;
+  font: 800 12px "Manrope", sans-serif;
+  letter-spacing: .12em;
 }
-
-/* Icon */
 
 .service-icon {
   position: absolute;
-  top: 12px;
-  right: 12px;
-
+  right: 14px;
+  bottom: 14px;
+  width: 42px;
+  height: 42px;
   display: grid;
   place-items: center;
-
-  width: 38px;
-  height: 38px;
-
-  color: #fff;
-  background: var(--s-red);
-
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  border-radius: 50%;
-
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255,255,255,.45);
+  border-radius: 14px;
+  color: white;
+  background: rgba(237,28,36,.88);
+  backdrop-filter: blur(8px);
 }
 
-/* Card content */
+.service-card-tag {
+  position: absolute;
+  left: 15px;
+  bottom: 17px;
+  max-width: calc(100% - 75px);
+  color: rgba(255,255,255,.9);
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: .12em;
+}
 
 .service-card-content {
   display: flex;
-  flex: 1;
   flex-direction: column;
-
-  padding: 17px 17px 15px;
+  align-items: flex-start;
+  padding: 18px 19px 19px;
 }
 
-.service-card-content h3 {
-  margin: 0 0 9px;
+.service-card-category {
+  color: var(--services-red-deep);
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: .16em;
+}
 
-  color: #381b12;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 20px;
-  font-weight: 700;
-  line-height: 1.08;
-  letter-spacing: -0.45px;
+.service-card-content h4 {
+  margin: 9px 0 8px;
+  color: #30221e;
+  font: 800 18px/1.2 "Manrope", sans-serif;
+  letter-spacing: -.045em;
 }
 
 .service-card-content > p {
+  min-height: 57px;
   margin: 0;
-
-  color: #806657;
-  font-size: 10px;
+  color: #78665e;
+  font-size: 11px;
   line-height: 1.65;
 }
 
-/* Card link */
+.service-card-content ul {
+  display: grid;
+  gap: 6px;
+  width: 100%;
+  margin: 13px 0 15px;
+  padding: 0;
+  list-style: none;
+}
+
+.service-card-content li {
+  position: relative;
+  padding-left: 14px;
+  color: #625149;
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+.service-card-content li::before {
+  position: absolute;
+  top: 5px;
+  left: 0;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--services-red);
+  content: "";
+}
 
 .service-link {
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-
+  gap: 9px;
   margin-top: auto;
-  padding-top: 15px;
-
-  color: #b5171e;
-  font-size: 8px;
-  font-weight: 900;
-  letter-spacing: 0.9px;
+  padding-top: 2px;
+  color: var(--services-red-deep);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .06em;
   text-decoration: none;
-
-  border-top: 1px solid rgba(75, 35, 22, 0.12);
-
-  transition: color 0.3s ease;
+  transition: gap .2s ease;
 }
 
-.service-link svg {
-  flex-shrink: 0;
-  transition: transform 0.3s ease;
-}
+.service-link:hover { gap: 14px; }
 
-.service-link:hover {
-  color: #710b10;
-}
-
-.service-link:hover svg {
-  transform: translateX(5px);
-}
-
-/* =========================================================
-   BOTTOM ENQUIRY STRIP
-========================================================= */
-
+/* Bottom enquiry strip */
 .services-bottom {
   position: absolute;
-  z-index: 7;
-  left: 8%;
-  right: 8%;
-  bottom: 2.2%;
-
+  z-index: 5;
+  right: clamp(38px, 7vw, 112px);
+  bottom: 2.1%;
+  left: clamp(38px, 7vw, 112px);
   display: flex;
   align-items: center;
-  gap: 20px;
-
-  min-height: 65px;
-  padding: 10px 20px;
-
-  color: #fff;
-  background:
-    linear-gradient(
-      105deg,
-      #24100b,
-      #45170f 65%,
-      #641016
-    );
-
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: 10px;
-
-  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.22);
-
-  opacity: 0;
+  gap: 19px;
+  min-height: 64px;
+  padding: 10px 18px;
+  border: 1px solid rgba(126,76,54,.12);
+  border-radius: 16px;
+  background: rgba(255,252,247,.84);
+  box-shadow: 0 10px 28px rgba(79,43,28,.06);
+  backdrop-filter: blur(12px);
   will-change: transform, opacity;
 }
 
 .services-bottom-icon {
-  display: grid;
-  place-items: center;
-  flex-shrink: 0;
-
+  flex: 0 0 auto;
   width: 43px;
   height: 43px;
-
-  color: #fff;
-  background: var(--s-red);
-  border-radius: 50%;
-}
-
-.services-bottom-divider {
-  width: 1px;
-  height: 35px;
-  flex-shrink: 0;
-  background: rgba(255, 255, 255, 0.22);
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  color: var(--services-red);
+  background: rgba(237,28,36,.09);
 }
 
 .services-bottom-copy {
   display: flex;
+  flex: 1;
   flex-direction: column;
-  gap: 5px;
+  gap: 4px;
 }
 
 .services-bottom-copy > span {
-  color: #ffb5a8;
+  color: #947d72;
   font-size: 8px;
   font-weight: 800;
-  letter-spacing: 1.4px;
+  letter-spacing: .15em;
 }
 
 .services-bottom-copy strong {
-  color: #fff;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 15px;
-  font-weight: 500;
+  color: var(--services-ink);
+  font: 800 13px "Manrope", sans-serif;
 }
 
 .services-bottom-link {
+  flex: 0 0 auto;
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  gap: 12px;
-
-  margin-left: auto;
+  gap: 9px;
   padding: 12px 16px;
-
-  flex-shrink: 0;
-
-  color: #fff;
-  background: var(--s-red);
-  border-radius: 5px;
-
-  font-size: 9px;
-  font-weight: 900;
+  border-radius: 999px;
+  color: white;
+  background: var(--services-red);
+  font-size: 10px;
+  font-weight: 800;
   text-decoration: none;
-  letter-spacing: 0.5px;
-
-  transition:
-    background 0.3s ease,
-    transform 0.3s ease;
+  transition: transform .2s ease, background .2s ease;
 }
 
 .services-bottom-link:hover {
-  background: #bd1019;
   transform: translateY(-2px);
+  background: var(--services-red-deep);
 }
-
-/* =========================================================
-   SCROLL PROGRESS
-========================================================= */
 
 .services-progress {
   position: absolute;
-  z-index: 12;
-  top: 4%;
-  right: 8%;
-
-  width: 145px;
-  height: 2px;
+  z-index: 8;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  background: rgba(111,75,60,.12);
 }
 
 .services-progress-track,
 .services-progress-fill {
   position: absolute;
-  inset: 0;
-
-  width: 100%;
-  height: 2px;
-
-  background: rgba(255, 255, 255, 0.2);
-  transform-origin: left center;
+  inset: 0 auto 0 0;
+  height: 100%;
 }
 
-.services-progress-fill {
-  background: var(--s-red);
-  transform: scaleX(0);
-  will-change: transform;
-}
-
-/* =========================================================
-   SCROLL COUNTER
-========================================================= */
+.services-progress-track { width: 100%; background: rgba(111,75,60,.1); }
+.services-progress-fill { width: 100%; background: var(--services-red); transform: scaleX(0); transform-origin: left center; }
 
 .services-counter {
   position: absolute;
-  z-index: 12;
-  top: 3.2%;
-  right: calc(8% + 160px);
-
+  z-index: 8;
+  top: 24px;
+  right: clamp(38px, 7vw, 112px);
   display: flex;
   align-items: center;
-  gap: 12px;
-}
-
-.services-counter > span:first-child {
-  color: #fff;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 14px;
-}
-
-.services-counter > span:last-child {
-  color: rgba(255, 255, 255, 0.45);
+  gap: 13px;
+  color: rgba(93,64,52,.65);
   font-size: 8px;
-  letter-spacing: 1px;
+  font-weight: 800;
+  letter-spacing: .13em;
 }
 
-/* =========================================================
-   LAPTOP
-========================================================= */
-
-@media (max-width: 1300px) and (min-width: 901px) {
-  .services-hero {
-    left: 6%;
-    right: 6%;
-    top: 7%;
-  }
-
-  .services-heading h2 {
-    font-size: clamp(42px, 4.8vw, 62px);
-  }
-
-  .services-product-visual {
-    height: 300px;
-  }
-
-  .services-opportunity-panel {
-    bottom: 11%;
-  }
-
-  .services-cards-track {
-    padding-left: 6%;
-    padding-right: 6%;
-  }
-
-  .service-card {
-    flex-basis: 245px;
-    width: 245px;
-  }
-
-  .services-bottom {
-    left: 6%;
-    right: 6%;
-  }
-
-  .services-progress {
-    right: 6%;
-  }
-
-  .services-counter {
-    right: calc(6% + 160px);
-  }
+.services-counter span:first-child {
+  color: var(--services-red-deep);
+  font: 800 11px "Manrope", sans-serif;
 }
 
-/* =========================================================
-   SMALL LAPTOP HEIGHT
-========================================================= */
+/* Tablet and mobile: no pinning, no horizontal overflow. */
+@media (max-width: 900px) {
+  .services-section { min-height: auto; overflow: hidden; }
+  .services-scene { height: auto; min-height: 0; overflow: hidden; padding: 76px 22px 45px; }
+  .services-opening { position: relative; inset: auto; display: flex; flex-direction: column; gap: 25px; padding: 0; }
+  .services-intro h2 { font-size: clamp(40px, 8vw, 62px); }
+  .services-intro > p { max-width: 650px; font-size: 14px; }
+  .services-product-visual { height: min(75vw, 440px); max-width: 600px; margin: 0 auto 30px; }
+  .services-product-caption { right: 3%; bottom: 0; }
+  .services-opportunity-panel { position: relative; inset: auto; padding: 0; }
+  .services-panel-heading { margin-bottom: 18px; }
+  .services-cards-window { overflow: visible; padding: 0; }
+  .services-cards-track { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; gap: 14px; transform: none !important; }
+  .service-card { min-width: 0; width: 100%; min-height: 0; }
+  .service-card-image { height: 160px; }
+  .service-card-content > p { min-height: 0; }
+  .services-bottom { position: relative; inset: auto; margin-top: 25px; flex-wrap: wrap; }
+  .services-bottom-copy { min-width: 180px; }
+  .services-bottom-link { margin-left: 62px; }
+  .services-counter, .services-progress { display: none; }
+}
 
-@media (max-height: 760px) and (min-width: 901px) {
-  .services-scene {
-    min-height: 650px;
-  }
+@media (max-width: 560px) {
+  .services-scene { padding: 65px 17px 35px; }
+  .services-eyebrow { font-size: 8px; letter-spacing: .14em; }
+  .services-intro h2 { font-size: clamp(37px, 9vw, 49px); }
+  .services-intro > p { font-size: 13px; line-height: 1.75; }
+  .services-hero-stats { gap: 20px; margin-top: 25px; }
+  .services-hero-stats strong { font-size: 21px; }
+  .services-hero-stats span { font-size: 7px; }
+  .services-product-visual { height: 82vw; max-height: 370px; }
+  .services-panel-heading h3 { font-size: 23px; }
+  .services-panel-count { font-size: 8px; }
+  .services-cards-track { grid-template-columns: 1fr; gap: 15px; }
+  .service-card { border-radius: 18px; }
+  .service-card-image { height: 185px; }
+  .service-card-content { padding: 17px; }
+  .service-card-content h4 { font-size: 18px; }
+  .service-card-content > p { font-size: 12px; }
+  .service-card-content li { font-size: 11px; }
+  .services-bottom { gap: 12px; padding: 14px; }
+  .services-bottom-icon { width: 39px; height: 39px; }
+  .services-bottom-copy { flex-basis: calc(100% - 55px); }
+  .services-bottom-copy strong { font-size: 12px; line-height: 1.4; }
+  .services-bottom-link { margin-left: 0; font-size: 9px; }
+}
 
-  .services-hero {
-    top: 5%;
-  }
+@media (prefers-reduced-motion: reduce) {
+  .service-card-image img,
+  .service-link,
+  .services-bottom-link { transition: none; }
+}
 
-  .services-heading h2 {
-    margin: 14px 0 10px;
-    font-size: clamp(40px, 4.4vw, 60px);
-  }
 
-  .services-heading > p {
-    font-size: 11px;
-  }
 
-  .services-hero-stats {
-    margin-top: 15px;
-  }
 
-  .services-product-visual {
-    height: 260px;
-  }
 
-  .services-opportunity-panel {
-    bottom: 10%;
-    min-height: 40%;
-    padding-top: 17px;
-  }
 
-  .service-card {
-    min-height: 245px;
-  }
 
-  .service-card-image {
-    flex-basis: 100px;
-    height: 100px;
-  }
 
-  .service-card-content {
-    padding: 13px;
-  }
 
-  .service-card-content h3 {
-    font-size: 18px;
-  }
 
-  .services-bottom {
-    min-height: 56px;
-    padding: 7px 14px;
-  }
 
-  .services-bottom-icon {
-    width: 37px;
-    height: 37px;
+
+
+
+
+
+
+
+
+/* Add this at the END of Services.redesigned.css.
+   Allows the pinned GSAP scene to hand off cleanly to Business Models on desktop. */
+@media (min-width: 901px) {
+  .services-section {
+    overflow: visible;
   }
 }
 
-/* =========================================================
-   TABLET
-========================================================= */
-
+/* Keep the compact mobile layout clipped because it is not pinned. */
 @media (max-width: 900px) {
   .services-section {
     overflow: hidden;
-  }
-
-  .services-scene {
-    display: flex;
-    flex-direction: column;
-
-    height: auto;
-    min-height: auto;
-
-    overflow: hidden;
-    padding: 85px 0 45px;
-  }
-
-  .services-hero,
-  .services-opportunity-panel,
-  .services-bottom {
-    position: relative;
-    inset: auto;
-  }
-
-  .services-hero {
-    display: grid;
-    grid-template-columns: 1fr 0.75fr;
-    align-items: center;
-    gap: 20px;
-
-    padding: 0 7%;
-  }
-
-  .services-heading {
-    max-width: 100%;
-  }
-
-  .services-heading h2 {
-    font-size: clamp(38px, 6vw, 55px);
-    letter-spacing: -2px;
-  }
-
-  .services-heading > p {
-    font-size: 12px;
-  }
-
-  .services-product-visual {
-    height: 300px;
-  }
-
-  .services-product-caption {
-    font-size: 7px;
-  }
-
-  .services-hero-stats {
-    flex-wrap: wrap;
-    gap: 20px;
-  }
-
-  .services-opportunity-panel {
-    width: 100%;
-    min-height: auto;
-    margin-top: 25px;
-    padding: 25px 0 35px;
-    border-radius: 40px 40px 0 0;
-  }
-
-  .services-panel-heading {
-    margin-bottom: 22px;
-  }
-
-  .services-cards-window {
-    overflow: visible;
-  }
-
-  .services-cards-track {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    width: auto;
-    padding: 0 7%;
-    gap: 18px;
-    transform: none !important;
-  }
-
-  .service-card {
-    width: 100%;
-    min-height: 290px;
-    flex: initial;
-  }
-
-  .service-card-image {
-    flex-basis: 135px;
-    height: 135px;
-  }
-
-  .service-card-content {
-    padding: 16px;
-  }
-
-  .service-card-content h3 {
-    font-size: 21px;
-  }
-
-  .service-card-content > p {
-    font-size: 11px;
-  }
-
-  .services-bottom {
-    display: flex;
-    flex-wrap: wrap;
-    margin: 25px 7% 0;
-    padding: 15px;
-    opacity: 1;
-  }
-
-  .services-progress,
-  .services-counter {
-    display: none;
-  }
-
-  .services-watermark {
-    top: 5%;
-    right: 0;
-  }
-}
-
-/* =========================================================
-   MOBILE
-========================================================= */
-
-@media (max-width: 600px) {
-  .services-scene {
-    padding-top: 75px;
-  }
-
-  .services-hero {
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 15px;
-  }
-
-  .services-heading h2 {
-    font-size: clamp(38px, 10vw, 52px);
-    line-height: 1;
-    letter-spacing: -1.8px;
-  }
-
-  .services-eyebrow {
-    font-size: 9px;
-    letter-spacing: 1.5px;
-  }
-
-  .services-heading > p {
-    font-size: 12px;
-    line-height: 1.8;
-  }
-
-  .services-hero-stats {
-    gap: 26px;
-    margin-top: 20px;
-  }
-
-  .services-hero-stats strong {
-    font-size: 21px;
-  }
-
-  .services-hero-stats span {
-    font-size: 7px;
-  }
-
-  .services-product-visual {
-    height: 250px;
-    margin-top: 0;
-  }
-
-  .services-product-visual img {
-    width: 100%;
-  }
-
-  .services-product-caption {
-    right: 3%;
-    bottom: 2%;
-  }
-
-  .services-opportunity-panel {
-    margin-top: 15px;
-    padding-top: 25px;
-    border-radius: 30px 30px 0 0;
-  }
-
-  .services-panel-heading {
-    gap: 9px;
-    margin: 0 6% 20px;
-  }
-
-  .services-panel-heading > span {
-    width: 22px;
-  }
-
-  .services-panel-heading strong {
-    font-size: 8px;
-    letter-spacing: 1.6px;
-  }
-
-  .services-cards-track {
-    grid-template-columns: 1fr;
-    gap: 18px;
-    padding: 0 6%;
-  }
-
-  .service-card {
-    min-height: 315px;
-    border-radius: 12px;
-  }
-
-  .service-card-image {
-    flex-basis: 150px;
-    height: 150px;
-  }
-
-  .service-number {
-    font-size: 30px;
-  }
-
-  .service-card-content {
-    padding: 17px;
-  }
-
-  .service-card-content h3 {
-    font-size: 23px;
-  }
-
-  .service-card-content > p {
-    font-size: 12px;
-    line-height: 1.7;
-  }
-
-  .service-link {
-    padding-top: 14px;
-    font-size: 9px;
-  }
-
-  .services-bottom {
-    align-items: flex-start;
-    gap: 12px;
-    margin: 20px 6% 0;
-    padding: 17px;
-  }
-
-  .services-bottom-icon {
-    width: 38px;
-    height: 38px;
-  }
-
-  .services-bottom-divider {
-    display: none;
-  }
-
-  .services-bottom-copy {
-    flex: 1;
-    min-width: 0;
-  }
-
-  .services-bottom-copy > span {
-    font-size: 7px;
-    line-height: 1.5;
-  }
-
-  .services-bottom-copy strong {
-    font-size: 13px;
-    line-height: 1.4;
-  }
-
-  .services-bottom-link {
-    width: 100%;
-    margin: 5px 0 0;
-    padding: 12px;
-    justify-content: center;
-    font-size: 9px;
-  }
-
-  .services-watermark {
-    font-size: 140px;
-    letter-spacing: -8px;
-  }
-}
-
-/* =========================================================
-   VERY SMALL MOBILE
-========================================================= */
-
-@media (max-width: 380px) {
-  .services-heading h2 {
-    font-size: 36px;
-  }
-
-  .services-hero-stats {
-    gap: 17px;
-  }
-
-  .services-hero-stats strong {
-    font-size: 18px;
-  }
-
-  .services-product-visual {
-    height: 215px;
-  }
-
-  .service-card {
-    min-height: 325px;
-  }
-}
-
-/* =========================================================
-   ACCESSIBILITY
-========================================================= */
-
-@media (prefers-reduced-motion: reduce) {
-  .services-eyebrow-dot::after {
-    animation: none;
-  }
-
-  .service-card-image img,
-  .service-link svg,
-  .services-bottom-link {
-    transition: none;
   }
 }

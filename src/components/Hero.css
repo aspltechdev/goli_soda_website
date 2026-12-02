@@ -4,10 +4,10 @@
    Brand red: #ED1C24
    ====================================== */
 
-.hero {
+.goli-hero-hero {
   --brand-red: #ed1c24;
-  --hero-ink: #231f20;
-  --hero-muted: #6d6869;
+  --hero-ink: #e7dfe1;
+  --hero-muted: #f6dbe0;
 
   position: relative;
   isolation: isolate;
@@ -18,7 +18,7 @@
   color: var(--hero-ink);
 }
 
-.hero-container {
+.goli-hero-hero-container {
   position: relative;
   z-index: 2;
   display: grid;
@@ -31,7 +31,7 @@
 
 /* Background styling */
 
-.hero-background-shape {
+.goli-hero-hero-background-shape {
   position: absolute;
   z-index: -1;
   right: -210px;
@@ -41,13 +41,13 @@
   border-radius: 50%;
   background: linear-gradient(
     140deg,
-    rgba(237, 28, 36, 0.08),
+    rgba(237, 28, 35, 0),
     rgba(237, 28, 36, 0.22)
   );
   transform: rotate(-25deg);
 }
 
-.hero-background-glow {
+.goli-hero-hero-background-glow {
   position: absolute;
   z-index: -1;
   top: 0;
@@ -55,20 +55,20 @@
   width: 440px;
   height: 440px;
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.8);
+  background: rgba(255, 255, 255, 0.603);
   filter: blur(85px);
   pointer-events: none;
 }
 
 /* Left content */
 
-.hero-copy {
+.goli-hero-hero-copy {
   position: relative;
   z-index: 3;
   min-width: 0;
 }
 
-.hero-eyebrow {
+.goli-hero-hero-eyebrow {
   display: inline-flex;
   align-items: center;
   gap: 10px;
@@ -85,7 +85,7 @@
   line-height: 1.5;
 }
 
-.hero-eyebrow-dot {
+.goli-hero-hero-eyebrow-dot {
   width: 9px;
   height: 9px;
   flex-shrink: 0;
@@ -94,7 +94,7 @@
   box-shadow: 0 0 0 4px rgba(237, 28, 36, 0.09);
 }
 
-.hero-copy h1 {
+.goli-hero-hero-copy h1 {
   margin: 0 0 24px;
   color: var(--hero-ink);
   font-size: clamp(42px, 4.3vw, 68px);
@@ -103,16 +103,16 @@
   letter-spacing: -2.7px;
 }
 
-.hero-red-text {
+.goli-hero-hero-red-text {
   color: var(--brand-red);
 }
 
-.hero-underline {
+.goli-hero-hero-underline {
   position: relative;
   display: inline-block;
 }
 
-.hero-underline::after {
+.goli-hero-hero-underline::after {
   content: "";
   position: absolute;
   right: 0;
@@ -124,7 +124,7 @@
   transform: rotate(-2deg);
 }
 
-.hero-description {
+.goli-hero-hero-description {
   max-width: 600px;
   margin: 0 0 28px;
   color: var(--hero-muted);
@@ -134,14 +134,14 @@
 
 /* Buttons */
 
-.hero-actions {
+.goli-hero-hero-actions {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: 13px;
 }
 
-.hero-btn {
+.goli-hero-hero-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -163,34 +163,34 @@
     box-shadow 0.25s ease;
 }
 
-.hero-btn-primary {
+.goli-hero-hero-btn-primary {
   background: var(--brand-red);
   color: #ffffff;
   box-shadow: 0 9px 22px rgba(237, 28, 36, 0.17);
 }
 
-.hero-btn-primary:hover {
+.goli-hero-hero-btn-primary:hover {
   transform: translateY(-3px);
   background: #cf151c;
   box-shadow: 0 14px 30px rgba(237, 28, 36, 0.25);
 }
 
-.hero-btn-primary svg {
+.goli-hero-hero-btn-primary svg {
   flex-shrink: 0;
   transition: transform 0.25s ease;
 }
 
-.hero-btn-primary:hover svg {
+.goli-hero-hero-btn-primary:hover svg {
   transform: translateX(4px);
 }
 
-.hero-btn-secondary {
+.goli-hero-hero-btn-secondary {
   border-color: var(--brand-red);
   background: rgba(255, 255, 255, 0.5);
   color: var(--brand-red);
 }
 
-.hero-btn-secondary:hover {
+.goli-hero-hero-btn-secondary:hover {
   transform: translateY(-3px);
   background: var(--brand-red);
   color: #ffffff;
@@ -198,7 +198,7 @@
 
 /* Benefits */
 
-.hero-benefits {
+.goli-hero-hero-benefits {
   display: flex;
   align-items: stretch;
   flex-wrap: wrap;
@@ -208,7 +208,7 @@
   border-top: 1px solid rgba(35, 31, 32, 0.12);
 }
 
-.hero-benefit {
+.goli-hero-hero-benefit {
   display: flex;
   align-items: center;
   gap: 10px;
@@ -221,16 +221,16 @@
   line-height: 1.5;
 }
 
-.hero-benefit:first-child {
+.goli-hero-hero-benefit:first-child {
   padding-left: 0;
 }
 
-.hero-benefit:last-child {
+.goli-hero-hero-benefit:last-child {
   padding-right: 0;
   border-right: 0;
 }
 
-.hero-benefit-icon {
+.goli-hero-hero-benefit-icon {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -244,14 +244,14 @@
 
 /* Bottom note */
 
-.hero-bottom-note {
+.goli-hero-hero-bottom-note {
   display: flex;
   align-items: center;
   gap: 13px;
   margin-top: 36px;
 }
 
-.hero-mini-bottles {
+.goli-hero-hero-mini-bottles {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -263,14 +263,14 @@
   color: var(--brand-red);
 }
 
-.hero-bottom-note > span:last-child {
+.goli-hero-hero-bottom-note > span:last-child {
   display: flex;
   flex-direction: column;
   gap: 5px;
 }
 
-.hero-bottom-note strong,
-.hero-bottom-note small {
+.goli-hero-hero-bottom-note strong,
+.goli-hero-hero-bottom-note small {
   color: #716b6c;
   font-size: 9px;
   font-weight: 800;
@@ -280,7 +280,7 @@
 
 /* Right product visual */
 
-.hero-visual {
+.goli-hero-hero-visual {
   position: relative;
   display: flex;
   align-items: center;
@@ -290,7 +290,7 @@
   isolation: isolate;
 }
 
-.hero-red-orbit {
+.goli-hero-hero-red-orbit {
   position: absolute;
   z-index: -2;
   top: 50%;
@@ -302,7 +302,7 @@
   transform: translate(-50%, -50%);
 }
 
-.hero-red-orbit::before {
+.goli-hero-hero-red-orbit::before {
   content: "";
   position: absolute;
   inset: -24px;
@@ -310,7 +310,7 @@
   border-radius: 50%;
 }
 
-.hero-image-halo {
+.goli-hero-hero-image-halo {
   position: absolute;
   z-index: -1;
   top: 50%;
@@ -328,7 +328,7 @@
   object-position shifts the crop toward its bottle visual.
 */
 
-.hero-product-image {
+.goli-hero-hero-product-image {
   position: relative;
   z-index: 1;
   display: flex;
@@ -340,7 +340,7 @@
   pointer-events: none;
 }
 
-.hero-product-image img {
+.goli-hero-hero-product-image img {
   display: block;
   width: 100%;
   height: 100%;
@@ -364,7 +364,7 @@
 
 /* Floating bubbles */
 
-.hero-bubble {
+.goli-hero-hero-bubble {
   position: absolute;
   z-index: 2;
   display: block;
@@ -382,14 +382,14 @@
   animation: hero-bubble-float 5s ease-in-out infinite;
 }
 
-.hero-bubble-one {
+.goli-hero-hero-bubble-one {
   top: 8%;
   left: 14%;
   width: 34px;
   height: 34px;
 }
 
-.hero-bubble-two {
+.goli-hero-hero-bubble-two {
   top: 20%;
   right: 8%;
   width: 20px;
@@ -397,7 +397,7 @@
   animation-delay: -1.5s;
 }
 
-.hero-bubble-three {
+.goli-hero-hero-bubble-three {
   right: 15%;
   bottom: 14%;
   width: 42px;
@@ -405,7 +405,7 @@
   animation-delay: -2.3s;
 }
 
-.hero-bubble-four {
+.goli-hero-hero-bubble-four {
   bottom: 25%;
   left: 6%;
   width: 15px;
@@ -426,7 +426,7 @@
 
 /* Floating business cards */
 
-.hero-floating-card {
+.goli-hero-hero-floating-card {
   position: absolute;
   z-index: 4;
   display: flex;
@@ -441,7 +441,7 @@
   backdrop-filter: blur(12px);
 }
 
-.hero-card-icon {
+.goli-hero-hero-card-icon {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -453,39 +453,39 @@
   color: var(--brand-red);
 }
 
-.hero-floating-card > span:last-child {
+.goli-hero-hero-floating-card > span:last-child {
   display: flex;
   flex-direction: column;
   gap: 5px;
 }
 
-.hero-floating-card small {
+.goli-hero-hero-floating-card small {
   color: #8a8182;
   font-size: 8px;
   font-weight: 800;
   letter-spacing: 1.3px;
 }
 
-.hero-floating-card strong {
+.goli-hero-hero-floating-card strong {
   color: #282223;
   font-size: 12px;
   font-weight: 800;
   line-height: 1.5;
 }
 
-.hero-card-manufacturing {
+.goli-hero-hero-card-manufacturing {
   top: 16%;
   left: -1%;
 }
 
-.hero-card-growth {
+.goli-hero-hero-card-growth {
   right: -1%;
   bottom: 21%;
 }
 
 /* Visual caption */
 
-.hero-image-caption {
+.goli-hero-hero-image-caption {
   position: absolute;
   z-index: 4;
   right: 0;
@@ -500,14 +500,14 @@
   line-height: 1.7;
 }
 
-.hero-image-caption svg {
+.goli-hero-hero-image-caption svg {
   flex-shrink: 0;
   color: var(--brand-red);
 }
 
 /* Scroll indicator */
 
-.hero-scroll {
+.goli-hero-hero-scroll {
   position: absolute;
   z-index: 3;
   bottom: 23px;
@@ -523,11 +523,11 @@
   transition: color 0.25s ease;
 }
 
-.hero-scroll:hover {
+.goli-hero-hero-scroll:hover {
   color: var(--brand-red);
 }
 
-.hero-scroll-line {
+.goli-hero-hero-scroll-line {
   position: relative;
   display: inline-block;
   width: 22px;
@@ -536,7 +536,7 @@
   border-radius: 14px;
 }
 
-.hero-scroll-line::after {
+.goli-hero-hero-scroll-line::after {
   content: "";
   position: absolute;
   top: 6px;
@@ -568,53 +568,53 @@
 /* Tablet */
 
 @media (max-width: 1100px) {
-  .hero {
+  .goli-hero-hero {
     padding: 65px 0 85px;
   }
 
-  .hero-container {
+  .goli-hero-hero-container {
     width: 92%;
     grid-template-columns: 1fr 0.9fr;
     gap: 8px;
   }
 
-  .hero-copy h1 {
+  .goli-hero-hero-copy h1 {
     font-size: clamp(39px, 5vw, 56px);
     letter-spacing: -1.9px;
   }
 
-  .hero-eyebrow {
+  .goli-hero-hero-eyebrow {
     font-size: 9px;
     letter-spacing: 1px;
   }
 
-  .hero-visual {
+  .goli-hero-hero-visual {
     min-height: 450px;
   }
 
-  .hero-product-image {
+  .goli-hero-hero-product-image {
     height: 450px;
   }
 
-  .hero-benefit {
+  .goli-hero-hero-benefit {
     padding: 0 10px;
     font-size: 10px;
   }
 
-  .hero-benefit-icon {
+  .goli-hero-hero-benefit-icon {
     width: 36px;
     height: 36px;
   }
 
-  .hero-floating-card {
+  .goli-hero-hero-floating-card {
     padding: 12px;
   }
 
-  .hero-card-manufacturing {
+  .goli-hero-hero-card-manufacturing {
     left: -3%;
   }
 
-  .hero-card-growth {
+  .goli-hero-hero-card-growth {
     right: -2%;
   }
 }
@@ -622,52 +622,52 @@
 /* Mobile */
 
 @media (max-width: 760px) {
-  .hero {
+  .goli-hero-hero {
     min-height: auto;
     padding: 55px 0 85px;
   }
 
-  .hero-container {
+  .goli-hero-hero-container {
     grid-template-columns: 1fr;
     width: min(600px, 90%);
     gap: 25px;
   }
 
-  .hero-copy h1 {
+  .goli-hero-hero-copy h1 {
     font-size: clamp(39px, 8.5vw, 57px);
     line-height: 1.08;
     letter-spacing: -1.8px;
   }
 
-  .hero-eyebrow {
+  .goli-hero-hero-eyebrow {
     margin-bottom: 22px;
     padding: 9px 12px;
     font-size: 9px;
   }
 
-  .hero-description {
+  .goli-hero-hero-description {
     font-size: 14px;
     line-height: 1.8;
   }
 
-  .hero-actions {
+  .goli-hero-hero-actions {
     align-items: stretch;
   }
 
-  .hero-btn {
+  .goli-hero-hero-btn {
     min-height: 49px;
     padding: 12px 17px;
     font-size: 11px;
   }
 
-  .hero-benefits {
+  .goli-hero-hero-benefits {
     justify-content: space-between;
     gap: 12px;
     margin-top: 28px;
     padding-top: 22px;
   }
 
-  .hero-benefit {
+  .goli-hero-hero-benefit {
     flex: 1;
     flex-direction: column;
     align-items: flex-start;
@@ -676,75 +676,75 @@
     font-size: 10px;
   }
 
-  .hero-benefit:first-child {
+  .goli-hero-hero-benefit:first-child {
     padding-left: 0;
   }
 
-  .hero-benefit:last-child {
+  .goli-hero-hero-benefit:last-child {
     padding-right: 0;
   }
 
-  .hero-benefit-icon {
+  .goli-hero-hero-benefit-icon {
     width: 39px;
     height: 39px;
   }
 
-  .hero-bottom-note {
+  .goli-hero-hero-bottom-note {
     margin-top: 25px;
   }
 
-  .hero-visual {
+  .goli-hero-hero-visual {
     width: 100%;
     min-height: 410px;
     margin: 0 auto;
   }
 
-  .hero-red-orbit {
+  .goli-hero-hero-red-orbit {
     width: 76%;
   }
 
-  .hero-product-image {
+  .goli-hero-hero-product-image {
     height: 410px;
   }
 
-  .hero-floating-card {
+  .goli-hero-hero-floating-card {
     max-width: 190px;
     gap: 9px;
     padding: 10px 12px;
     border-radius: 12px;
   }
 
-  .hero-card-icon {
+  .goli-hero-hero-card-icon {
     width: 35px;
     height: 35px;
   }
 
-  .hero-floating-card strong {
+  .goli-hero-hero-floating-card strong {
     font-size: 10px;
   }
 
-  .hero-floating-card small {
+  .goli-hero-hero-floating-card small {
     font-size: 7px;
   }
 
-  .hero-card-manufacturing {
+  .goli-hero-hero-card-manufacturing {
     top: 13%;
     left: 0;
   }
 
-  .hero-card-growth {
+  .goli-hero-hero-card-growth {
     right: 0;
     bottom: 18%;
   }
 
-  .hero-image-caption {
+  .goli-hero-hero-image-caption {
     right: 4%;
     bottom: 0;
     max-width: 205px;
     font-size: 10px;
   }
 
-  .hero-scroll {
+  .goli-hero-hero-scroll {
     bottom: 22px;
     white-space: nowrap;
   }
@@ -753,79 +753,79 @@
 /* Small phones */
 
 @media (max-width: 420px) {
-  .hero {
+  .goli-hero-hero {
     padding-top: 42px;
   }
 
-  .hero-container {
+  .goli-hero-hero-container {
     width: 91%;
   }
 
-  .hero-copy h1 {
+  .goli-hero-hero-copy h1 {
     font-size: clamp(35px, 9vw, 42px);
     letter-spacing: -1.3px;
   }
 
-  .hero-eyebrow {
+  .goli-hero-hero-eyebrow {
     gap: 7px;
     font-size: 8px;
     letter-spacing: 0.6px;
   }
 
-  .hero-actions {
+  .goli-hero-hero-actions {
     flex-direction: column;
   }
 
-  .hero-btn {
+  .goli-hero-hero-btn {
     width: 100%;
   }
 
-  .hero-benefits {
+  .goli-hero-hero-benefits {
     gap: 7px;
   }
 
-  .hero-benefit {
+  .goli-hero-hero-benefit {
     padding: 0 6px;
     font-size: 9px;
   }
 
-  .hero-benefit-icon {
+  .goli-hero-hero-benefit-icon {
     width: 34px;
     height: 34px;
   }
 
-  .hero-visual {
+  .goli-hero-hero-visual {
     min-height: 335px;
   }
 
-  .hero-product-image {
+  .goli-hero-hero-product-image {
     height: 335px;
   }
 
-  .hero-floating-card {
+  .goli-hero-hero-floating-card {
     max-width: 165px;
     padding: 9px;
   }
 
-  .hero-card-icon {
+  .goli-hero-hero-card-icon {
     width: 30px;
     height: 30px;
   }
 
-  .hero-card-icon svg {
+  .goli-hero-hero-card-icon svg {
     width: 18px;
     height: 18px;
   }
 
-  .hero-card-manufacturing {
+  .goli-hero-hero-card-manufacturing {
     top: 9%;
   }
 
-  .hero-card-growth {
+  .goli-hero-hero-card-growth {
     bottom: 16%;
   }
 
-  .hero-image-caption {
+  .goli-hero-hero-image-caption {
     max-width: 175px;
     font-size: 9px;
   }
@@ -834,24 +834,24 @@
 /* Accessibility */
 
 @media (prefers-reduced-motion: reduce) {
-  .hero-bubble,
-  .hero-scroll-line::after {
+  .goli-hero-hero-bubble,
+  .goli-hero-hero-scroll-line::after {
     animation: none;
   }
 
-  .hero-btn,
-  .hero-scroll {
+  .goli-hero-hero-btn,
+  .goli-hero-hero-scroll {
     transition: none;
   }
 }
 
 /* =========================================
    GOLI SODA — HERO BACKGROUND ONLY
-   Background image: herobg.png
+   Background image: herobg.goli-hero-png
    Brand colour: Asoka Red #ED1C24
    ========================================= */
 
-.hero-background {
+.goli-hero-hero-background {
   position: absolute;
   z-index: -3;
   inset: 0;
@@ -867,7 +867,7 @@
 
 /* Cream overlay to protect text readability */
 
-.hero-background-tint {
+.goli-hero-hero-background-tint {
   position: absolute;
   z-index: -2;
   inset: 0;
@@ -886,7 +886,7 @@
 
 /* Ambient white glow */
 
-.hero-background::after {
+.goli-hero-hero-background::after {
   content: "";
   position: absolute;
   top: 5%;
@@ -905,11 +905,11 @@
 /* Tablet */
 
 @media (max-width: 1100px) {
-  .hero-background {
+  .goli-hero-hero-background {
     background-position: 62% center;
   }
 
-  .hero-background-tint {
+  .goli-hero-hero-background-tint {
     background: linear-gradient(
       90deg,
       rgba(247, 243, 242, 0.99) 0%,
@@ -923,12 +923,12 @@
 /* Mobile */
 
 @media (max-width: 760px) {
-  .hero-background {
+  .goli-hero-hero-background {
     background-position: 65% center;
     background-size: cover;
   }
 
-  .hero-background-tint {
+  .goli-hero-hero-background-tint {
     background: linear-gradient(
       180deg,
       rgba(247, 243, 242, 0.97) 0%,
@@ -941,11 +941,11 @@
 /* Small phones */
 
 @media (max-width: 420px) {
-  .hero-background {
+  .goli-hero-hero-background {
     background-position: 63% center;
   }
 
-  .hero-background-tint {
+  .goli-hero-hero-background-tint {
     background: linear-gradient(
       180deg,
       rgba(247, 243, 242, 0.98) 0%,
@@ -960,13 +960,13 @@
    CINEMATIC SCROLL STORY HERO
 ========================================= */
 
-.hero-story-section {
+.goli-hero-hero-story-section {
   position: relative;
   min-height: 100svh;
   background: #100b08;
 }
 
-.hero-story-section .hero {
+.goli-hero-hero-story-section .goli-hero-hero {
   position: relative;
   width: 100%;
   height: 100svh;
@@ -976,7 +976,7 @@
   background: #100b08;
 }
 
-.hero-story-section .hero-background {
+.goli-hero-hero-story-section .goli-hero-hero-background {
   position: absolute;
   inset: -8%;
   z-index: -3;
@@ -986,7 +986,7 @@
   will-change: transform;
 }
 
-.hero-background-tint {
+.goli-hero-hero-background-tint {
   position: absolute;
   inset: 0;
   z-index: -2;
@@ -1005,16 +1005,16 @@
   pointer-events: none;
 }
 
-.hero-grain {
+.goli-hero-hero-grain {
   position: absolute;
   inset: 0;
   z-index: -1;
   opacity: 0.12;
   pointer-events: none;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.4'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.goli-hero-w3.goli-hero-org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.4'/%3E%3C/svg%3E");
 }
 
-.hero-story-section .hero-container {
+.goli-hero-hero-story-section .goli-hero-hero-container {
   position: relative;
   z-index: 2;
   min-height: 100svh;
@@ -1022,7 +1022,7 @@
 
 /* Scroll progress rail */
 
-.hero-story-progress {
+.goli-hero-hero-story-progress {
   position: absolute;
   z-index: 10;
   left: 32px;
@@ -1033,20 +1033,20 @@
   background: rgba(255, 255, 255, 0.2);
 }
 
-.hero-progress-track,
-.hero-progress-fill {
+.goli-hero-hero-progress-track,
+.goli-hero-hero-progress-fill {
   position: absolute;
   inset: 0;
   width: 2px;
 }
 
-.hero-progress-fill {
+.goli-hero-hero-progress-fill {
   background: #ed1c24;
   transform: scaleY(0);
   transform-origin: top;
 }
 
-.hero-progress-label {
+.goli-hero-hero-progress-label {
   position: absolute;
   left: 14px;
   top: 50%;
@@ -1062,26 +1062,26 @@
 
 /* Main content */
 
-.hero-copy {
+.goli-hero-hero-copy {
   position: relative;
   z-index: 4;
   will-change: transform, opacity;
 }
 
-.hero-copy h1 {
+.goli-hero-hero-copy h1 {
   text-wrap: balance;
 }
 
-.hero-red-text {
+.goli-hero-hero-red-text {
   color: #ed292f;
 }
 
-.hero-underline {
+.goli-hero-hero-underline {
   position: relative;
   display: inline-block;
 }
 
-.hero-underline::after {
+.goli-hero-hero-underline::after {
   content: "";
   position: absolute;
   bottom: -7px;
@@ -1095,21 +1095,21 @@
 
 /* Product image */
 
-.hero-visual {
+.goli-hero-hero-visual {
   position: relative;
   z-index: 3;
   isolation: isolate;
   will-change: transform;
 }
 
-.hero-product-image {
+.goli-hero-hero-product-image {
   position: relative;
   z-index: 3;
   transform-origin: center center;
   will-change: transform;
 }
 
-.hero-product-image img {
+.goli-hero-hero-product-image img {
   display: block;
   width: 100%;
   height: auto;
@@ -1118,7 +1118,7 @@
 
 /* Floating bubbles */
 
-.hero-bubble {
+.goli-hero-hero-bubble {
   position: absolute;
   z-index: 2;
   border: 1px solid rgba(255, 255, 255, 0.55);
@@ -1128,28 +1128,28 @@
   will-change: transform, opacity;
 }
 
-.hero-bubble-one {
+.goli-hero-hero-bubble-one {
   width: 14px;
   height: 14px;
   top: 12%;
   left: 15%;
 }
 
-.hero-bubble-two {
+.goli-hero-hero-bubble-two {
   width: 9px;
   height: 9px;
   top: 28%;
   right: 12%;
 }
 
-.hero-bubble-three {
+.goli-hero-hero-bubble-three {
   width: 20px;
   height: 20px;
   bottom: 18%;
   left: 10%;
 }
 
-.hero-bubble-four {
+.goli-hero-hero-bubble-four {
   width: 7px;
   height: 7px;
   top: 55%;
@@ -1158,25 +1158,25 @@
 
 /* Floating cards */
 
-.hero-floating-card {
+.goli-hero-hero-floating-card {
   position: absolute;
   z-index: 5;
   will-change: transform, opacity;
 }
 
-.hero-card-manufacturing {
+.goli-hero-hero-card-manufacturing {
   left: -5%;
   top: 28%;
 }
 
-.hero-card-growth {
+.goli-hero-hero-card-growth {
   right: -5%;
   bottom: 18%;
 }
 
 /* Closing scroll story */
 
-.hero-scroll-story {
+.goli-hero-hero-scroll-story {
   position: absolute;
   z-index: 8;
   left: 50%;
@@ -1190,7 +1190,7 @@
   will-change: transform, opacity;
 }
 
-.hero-story-eyebrow {
+.goli-hero-hero-story-eyebrow {
   display: inline-block;
   margin-bottom: 20px;
   color: #ffaaa0;
@@ -1199,7 +1199,7 @@
   letter-spacing: 3px;
 }
 
-.hero-scroll-story h2 {
+.goli-hero-hero-scroll-story h2 {
   margin: 0;
   font-size: clamp(42px, 6vw, 82px);
   line-height: 0.98;
@@ -1207,11 +1207,11 @@
   letter-spacing: -3px;
 }
 
-.hero-scroll-story h2 span {
+.goli-hero-hero-scroll-story h2 span {
   color: #ed292f;
 }
 
-.hero-scroll-story p {
+.goli-hero-hero-scroll-story p {
   max-width: 440px;
   margin: 22px auto;
   color: rgba(255, 255, 255, 0.75);
@@ -1219,7 +1219,7 @@
   line-height: 1.7;
 }
 
-.hero-story-link {
+.goli-hero-hero-story-link {
   display: inline-flex;
   align-items: center;
   gap: 12px;
@@ -1234,7 +1234,7 @@
 
 /* Scroll indicator */
 
-.hero-scroll {
+.goli-hero-hero-scroll {
   position: absolute;
   z-index: 9;
   bottom: 28px;
@@ -1250,7 +1250,7 @@
   transform: translateX(-50%);
 }
 
-.hero-scroll-mouse {
+.goli-hero-hero-scroll-mouse {
   position: relative;
   width: 20px;
   height: 32px;
@@ -1258,7 +1258,7 @@
   border-radius: 20px;
 }
 
-.hero-scroll-mouse span {
+.goli-hero-hero-scroll-mouse span {
   position: absolute;
   top: 6px;
   left: 50%;
@@ -1286,62 +1286,62 @@
 /* Responsive */
 
 @media (max-width: 900px) {
-  .hero-story-progress {
+  .goli-hero-hero-story-progress {
     display: none;
   }
 
-  .hero-story-section .hero {
+  .goli-hero-hero-story-section .goli-hero-hero {
     min-height: 700px;
   }
 
-  .hero-card-manufacturing {
+  .goli-hero-hero-card-manufacturing {
     left: 0;
   }
 
-  .hero-card-growth {
+  .goli-hero-hero-card-growth {
     right: 0;
   }
 }
 
 @media (max-width: 600px) {
-  .hero-story-section .hero {
+  .goli-hero-hero-story-section .goli-hero-hero {
     height: 100svh;
     min-height: 720px;
   }
 
-  .hero-story-section .hero-container {
+  .goli-hero-hero-story-section .goli-hero-hero-container {
     padding-top: 90px;
   }
 
-  .hero-visual {
+  .goli-hero-hero-visual {
     max-width: 100%;
   }
 
-  .hero-floating-card {
+  .goli-hero-hero-floating-card {
     display: none;
   }
 
-  .hero-scroll-story {
+  .goli-hero-hero-scroll-story {
     width: 90%;
   }
 
-  .hero-scroll-story h2 {
+  .goli-hero-hero-scroll-story h2 {
     font-size: 43px;
     letter-spacing: -1.5px;
   }
 
-  .hero-scroll-story p {
+  .goli-hero-hero-scroll-story p {
     font-size: 13px;
   }
 
-  .hero-scroll {
+  .goli-hero-hero-scroll {
     bottom: 18px;
     font-size: 9px;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .hero-scroll-mouse span {
+  .goli-hero-hero-scroll-mouse span {
     animation: none;
   }
 }
