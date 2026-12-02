@@ -257,7 +257,7 @@
 .about-story-content {
   position: absolute;
   z-index: 5;
-  top: 50%;
+  top: 20%;
   left: 50%;
   width: min(1120px, 86vw);
   display: grid;
@@ -747,5 +747,308 @@
   .about-story-link,
   .about-final-link {
     transition: none;
+  }
+}
+
+
+/* ABOUT STORY + FOUR PILLARS VISIBILITY FIX
+   Append this block to the END of About.css. It keeps the existing visual style
+   while ensuring all four pillar cards fit in the story chapter. */
+
+@media (min-width: 901px) {
+  .about-story-content {
+    width: min(1280px, calc(100% - 112px));
+    max-width: 1280px;
+    max-height: 82vh;
+    min-height: 0;
+    overflow: visible;
+    align-items: center;
+    gap: clamp(28px, 4vw, 68px);
+  }
+
+  .about-story-copy {
+    min-width: 0;
+    max-width: 470px;
+  }
+
+  .about-pillars {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(2, minmax(0, auto));
+    gap: clamp(12px, 1.35vw, 22px);
+    width: 100%;
+    min-width: 0;
+    max-height: 78vh;
+    overflow: visible;
+    align-content: center;
+  }
+
+  .about-pillar {
+    min-width: 0;
+    min-height: 0;
+    height: 100%;
+    padding: clamp(18px, 1.8vw, 28px);
+    overflow: visible;
+  }
+
+  .about-pillar h4 {
+    font-size: clamp(17px, 1.35vw, 22px);
+    line-height: 1.18;
+    overflow-wrap: anywhere;
+  }
+
+  .about-pillar p {
+    font-size: clamp(13px, 0.95vw, 15px);
+    line-height: 1.5;
+  }
+}
+
+@media (min-width: 901px) and (max-height: 760px) {
+  .about-story-content {
+    max-height: 84vh;
+    gap: 28px;
+  }
+
+  .about-pillars {
+    gap: 12px;
+    max-height: 82vh;
+  }
+
+  .about-pillar {
+    padding: 16px 18px;
+  }
+
+  .about-pillar-icon {
+    width: 42px;
+    height: 42px;
+  }
+}
+
+
+/* =========================================================
+   FINAL DESKTOP STORY LAYOUT
+   Keeps the full story copy and all four pillars visible
+   inside the pinned 100vh scene.
+   ========================================================= */
+
+@media (min-width: 901px) {
+  .about-scene {
+    min-height: 620px;
+  }
+
+  .about-story-content {
+    top: 50%;
+    left: 50%;
+    width: min(1280px, calc(100% - 112px));
+    max-width: 1280px;
+    max-height: 88vh;
+    height: auto;
+    grid-template-columns: minmax(250px, 0.78fr) minmax(0, 1.22fr);
+    align-items: center;
+    gap: clamp(28px, 4vw, 64px);
+    overflow: visible;
+  }
+
+  .about-story-copy {
+    min-width: 0;
+    max-width: 440px;
+  }
+
+  .about-story-copy h3 {
+    margin: 15px 0 14px;
+    font-size: clamp(34px, 3.15vw, 50px);
+    line-height: 1.04;
+  }
+
+  .about-story-copy > p {
+    max-width: 410px;
+    font-size: clamp(12px, 0.92vw, 14px);
+    line-height: 1.65;
+  }
+
+  .about-story-link {
+    margin-top: 18px;
+    padding: 12px 16px;
+    font-size: 11px;
+  }
+
+  .about-pillars {
+    display: grid;
+    width: 100%;
+    min-width: 0;
+    height: min(58vh, 480px);
+    max-height: 58vh;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+    align-content: stretch;
+    gap: clamp(10px, 1.15vw, 18px);
+    overflow: visible;
+  }
+
+  .about-pillar {
+    display: flex;
+    min-width: 0;
+    min-height: 0;
+    height: auto;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: clamp(14px, 1.45vw, 22px);
+    border-radius: 17px;
+    overflow: hidden;
+  }
+
+  .about-pillar-top {
+    flex: 0 0 auto;
+    margin-bottom: clamp(10px, 1.2vh, 16px);
+  }
+
+  .about-pillar-icon {
+    width: clamp(34px, 3vw, 42px);
+    height: clamp(34px, 3vw, 42px);
+    border-radius: 12px;
+  }
+
+  .about-pillar-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .about-pillar h4 {
+    margin: 0 0 7px;
+    font-size: clamp(13px, 1.12vw, 17px);
+    line-height: 1.22;
+    overflow-wrap: normal;
+  }
+
+  .about-pillar p {
+    font-size: clamp(11px, 0.82vw, 13px);
+    line-height: 1.48;
+    overflow-wrap: break-word;
+  }
+}
+
+/* Short laptop / compact desktop */
+@media (min-width: 901px) and (max-height: 800px) {
+  .about-story-content {
+    width: min(1200px, calc(100% - 96px));
+    max-height: 88vh;
+    grid-template-columns: minmax(235px, 0.76fr) minmax(0, 1.24fr);
+    gap: 28px;
+  }
+
+  .about-story-copy h3 {
+    font-size: clamp(31px, 3vw, 44px);
+  }
+
+  .about-story-copy > p {
+    font-size: 12px;
+    line-height: 1.55;
+  }
+
+  .about-pillars {
+    height: min(62vh, 430px);
+    max-height: 62vh;
+    gap: 10px;
+  }
+
+  .about-pillar {
+    padding: 13px 15px;
+  }
+
+  .about-pillar-top {
+    margin-bottom: 9px;
+  }
+
+  .about-pillar h4 {
+    font-size: 13px;
+  }
+
+  .about-pillar p {
+    font-size: 10.5px;
+    line-height: 1.42;
+  }
+}
+
+/* Very short screens: preserve all cards and reduce visual density */
+@media (min-width: 901px) and (max-height: 650px) {
+  .about-story-content {
+    width: min(1120px, calc(100% - 84px));
+    gap: 24px;
+  }
+
+  .about-story-copy h3 {
+    margin: 10px 0;
+    font-size: 30px;
+  }
+
+  .about-story-copy > p {
+    font-size: 11px;
+  }
+
+  .about-story-link {
+    margin-top: 12px;
+    padding: 10px 13px;
+  }
+
+  .about-pillars {
+    height: 64vh;
+    max-height: 390px;
+    gap: 9px;
+  }
+
+  .about-pillar {
+    padding: 11px 12px;
+  }
+
+  .about-pillar-icon {
+    width: 32px;
+    height: 32px;
+  }
+
+  .about-pillar h4 {
+    font-size: 12px;
+  }
+
+  .about-pillar p {
+    font-size: 10px;
+  }
+}
+
+/* Tablet: keep all four cards in a clean two-column grid */
+@media (min-width: 601px) and (max-width: 900px) {
+  .about-pillars {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto;
+    gap: 12px;
+  }
+
+  .about-pillar {
+    min-height: 155px;
+  }
+}
+
+/* Small phones: one column prevents cramped or clipped pillar text */
+@media (max-width: 520px) {
+  .about-pillars {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .about-pillar {
+    min-height: 0;
+    padding: 17px;
+  }
+
+  .about-pillar-top {
+    margin-bottom: 12px;
+  }
+
+  .about-pillar h4 {
+    font-size: 14px;
+  }
+
+  .about-pillar p {
+    font-size: 12px;
+    line-height: 1.6;
   }
 }
