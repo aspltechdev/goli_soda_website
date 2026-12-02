@@ -27,34 +27,51 @@
   max-height: 1080px;
   overflow: hidden;
   isolation: isolate;
-  background:
-    radial-gradient(ellipse at 75% 40%, rgba(255,255,255,.55), transparent 35%),
-    linear-gradient(115deg, #fff6e9 0%, #f9e8d4 55%, #f2dcc4 100%);
+  /* background:
+    radial-gradient(ellipse at 75% 40%, rgba(255,255,255,.48), transparent 38%),
+    linear-gradient(115deg, #fff6e9 0%, #f9e8d4 55%, #f2dcc4 100%); */
 }
+
+/* Soft top veil blends this section into the preceding cream/red section. */
+.audience-scene::before {
+  content: "";
+  position: absolute;
+  z-index: 3;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 34px;
+  pointer-events: none;
+  /* background: linear-gradient(180deg, rgba(255,248,239,.72), transparent); */
+}
+
 .audience-bg-photo {
   position: absolute;
-  z-index: -3;
+  z-index: 0;
   inset: 0;
-  opacity: .19;
-  background-image: var(--audience-bg-image);
+  opacity: .30;
+  background-image: url("../assets/audiencebgg.png");
   background-size: cover;
   background-position: center;
-  filter: saturate(.72) sepia(.16);
-  transform: scale(1.03);
+  background-repeat: no-repeat;
+  /* filter: saturate(.82) sepia(.12); */
+  /* transform: scale(1.035); */
+  pointer-events: none;
 }
 .audience-scene::after {
   content: "";
   position: absolute;
-  z-index: -2;
+  z-index: 1;
   inset: 0;
   pointer-events: none;
-  background:
-    linear-gradient(90deg, rgba(255,246,233,.7), rgba(255,246,233,.15) 62%, rgba(255,246,233,.2)),
-    radial-gradient(ellipse at 20% 45%, rgba(255,255,255,.55), transparent 58%);
+  /* background:
+    linear-gradient(90deg, rgba(255,246,233,.86) 0%, rgba(255,246,233,.62) 40%, rgba(255,246,233,.30) 100%),
+    linear-gradient(180deg, rgba(255,248,239,.20), rgba(255,239,220,.34)),
+    radial-gradient(ellipse at 20% 45%, rgba(255,255,255,.48), transparent 58%); */
 }
 .audience-red-ribbon {
   position: absolute;
-  z-index: 8;
+  z-index: 4;
   pointer-events: none;
   background: linear-gradient(135deg, #a90812 0%, #ed1c24 65%, #ff5a40 100%);
   filter: drop-shadow(0 8px 14px rgba(125,8,14,.15));
@@ -77,7 +94,7 @@
 }
 .audience-bubbles {
   position: absolute;
-  z-index: 0;
+  z-index: 2;
   inset: 0;
   pointer-events: none;
   opacity: .48;
@@ -91,7 +108,7 @@
 
 .audience-shell {
   position: relative;
-  z-index: 2;
+  z-index: 5;
   display: grid;
   grid-template-columns: minmax(300px, 28%) minmax(0, 72%);
   align-items: center;
@@ -346,7 +363,7 @@
 /* Bottom progress + round arrows */
 .audience-bottom {
   position: absolute;
-  z-index: 20;
+  z-index: 6;
   right: clamp(42px, 5.5vw, 92px);
   bottom: 5.2%;
   left: clamp(42px, 5.5vw, 92px);

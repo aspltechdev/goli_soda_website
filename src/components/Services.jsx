@@ -16,15 +16,15 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 import "./Services.css";
 
-import servicesBg from "../assets/s121.png";
-import heroImage from "../assets/s122.png";
+import servicesBg from "../assets/sss.png";
+import heroImage from "../assets/ss.png";
 
-import ser1 from "../assets/businness.png";
-import ser2 from "../assets/manufacture.png";
-import ser3 from "../assets/distribution.png";
-import ser4 from "../assets/ser4.png";
-import ser5 from "../assets/ser5.png";
-import ser6 from "../assets/ser6.png";
+import ser1 from "../assets/z1.png";
+import ser2 from "../assets/z2.png";
+import ser3 from "../assets/z3.png";
+import ser4 from "../assets/z4.png";
+import ser5 from "../assets/z5.png";
+import ser6 from "../assets/b6.png";
 
 gsap.registerPlugin(ScrollTrigger);
 

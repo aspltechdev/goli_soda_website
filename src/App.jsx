@@ -15,9 +15,10 @@ function App() {
       <Navbar />
       <Hero />
       <About/>
+          <Audience/>
       <Services/>
-      <BusinessModels/>
-      <Audience/>
+      {/* <BusinessModels/> */}
+      {/* <Audience/> */}
       <Process/>
       <CTASection/>
       <ContactForm/>

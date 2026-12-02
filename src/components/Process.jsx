@@ -1039,7 +1039,7 @@ export default function Process() {
   return (
     <section className="process-section" id="process" ref={sectionRef}>
       <div className="process-stage">
-        <div className="process-decor" aria-hidden="true">
+        {/* <div className="process-decor" aria-hidden="true">
           <span className="process-red-fold process-red-fold-top" />
           <span className="process-red-fold process-red-fold-bottom" />
           <span className="process-bubble process-bubble-1" />
@@ -1047,7 +1047,7 @@ export default function Process() {
           <span className="process-bubble process-bubble-3" />
           <span className="process-bottle" />
           <span className="process-factory" />
-        </div>
+        </div> */}
 
         <header className="process-heading" ref={headingRef}>
           <div className="process-eyebrow">OUR PROCESS <span /></div>

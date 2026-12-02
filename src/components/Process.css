@@ -26,7 +26,8 @@
   overflow: hidden;
   isolation: isolate;
   background:
-    radial-gradient(ellipse at 72% 12%, #fffaf0 0, #fff3e4 38%, transparent 67%),
+    linear-gradient(90deg, rgba(255, 244, 228, 0.16), rgba(255, 239, 218, 0.10)),
+    url("../assets/process-bg.jpg") center center / cover no-repeat,
     linear-gradient(110deg, #fff5e7 0%, #fbe7d0 65%, #f5dcc1 100%);
 }
 
